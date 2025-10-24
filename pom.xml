@@ -106,7 +106,7 @@
           </platforms>
           <programs>
             <program>
-              <id>lab1</id>
+              <id>java-lab</id>
               <mainClass>se.progic.javalab.App</mainClass>
             </program>
           </programs>
@@ -128,7 +128,7 @@
         <executions>
           <execution>
             <id>zip-app-dir</id>
-            <phase>verify</phase>
+            <phase>package</phase>
             <configuration>
               <target>
                 <zip
